@@ -2,7 +2,7 @@ The ME Boot ROM is the fist code which executes in ME on power-on and reset. It 
 
  - compiler helpers (register saving/restoring functions, arithmetic helpers (long multiplication/division/etc.))
  - standard libc functions (e.g. `memcpy`, `strcpy`, `printf` and so on)
- - Thread X RTOS functions
+ - [Thread X RTOS API functions](https://rtos.com/solutions/threadx/api/)
  - Cryptographic library functions (RSA, SHA, AES, PRNG)
  - memory management (MMU, DMA, UMA)
  
